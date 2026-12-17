@@ -1,0 +1,6 @@
+text = input("Enter a string: ")
+
+print("Ends with a period:", text.endswith("."))
+print("All alphabetic:", text.isalpha())
+print("Contains 'x':", "x" in text)
+print(text.replace("e", "E"))
